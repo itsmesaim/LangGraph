@@ -116,3 +116,8 @@ venv.bak/
 
 # Windows
 Thumbs.db
+
+# Project
+.chroma/
+graph.png
+LEARNING_LOG.md
