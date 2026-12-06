@@ -115,4 +115,9 @@ venv.bak/
 .DS_Store
 
 # Windows
-Thumbs.db.chroma/
+Thumbs.db
+
+# Project
+.chroma/
+graph.png
+LEARNING_LOG.md

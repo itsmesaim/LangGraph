@@ -13,7 +13,8 @@ from ingestion import retriever
 def test_retrival_grader_answer_yes() -> None:
     question = "agent memory"
     docs = retriever.invoke(question)
-    doc_txt = docs[1].page_content
+    # pick a doc that really mentions memory: retrieval order can include noise chunks
+    doc_txt = next(d.page_content for d in docs if "memory" in d.page_content.lower())
 
     res: GradeDocuments = retrieval_grader.invoke(
         {"question": question, "document": doc_txt}
